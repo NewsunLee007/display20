@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>教学月查工作阶段总结及反思｜精品汇报版</title>
+<style>
+
+:root{
+  --scale:1;
+  --navy:#132443;
+  --deep:#0a1630;
+  --blue:#2f61c9;
+  --cyan:#2aa9c9;
+  --amber:#f0a03a;
+  --rose:#cf5c6c;
+  --green:#4c9a7b;
+  --ink:#172238;
+  --muted:#66758d;
+  --cream:#fff7ea;
+  --card:rgba(255,255,255,.82);
+  --line:rgba(47,97,201,.16);
+  --shadow:0 26px 70px rgba(13,35,76,.18);
+  --title-font:"STZhongsong","Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --body-font:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;
+  --num-font:Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;color:var(--ink);font-family:var(--body-font);background:#f2f6fb;}
+body::before{content:"";position:fixed;inset:0;z-index:-10;background:
+  radial-gradient(circle at 6% 12%,rgba(47,97,201,.18),transparent 27%),
+  radial-gradient(circle at 94% 16%,rgba(240,160,58,.22),transparent 26%),
+  radial-gradient(circle at 80% 88%,rgba(42,169,201,.18),transparent 34%),
+  linear-gradient(135deg,#edf5ff 0%,#fffaf1 48%,#eef8fa 100%);}
+body::after{content:"";position:fixed;inset:0;z-index:-9;opacity:.42;background-image:
+  linear-gradient(rgba(19,36,67,.045) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(19,36,67,.035) 1px,transparent 1px);
+  background-size:38px 38px;mask-image:linear-gradient(130deg,transparent 0%,#000 18%,#000 80%,transparent 100%);}
+.deck{width:100vw;height:100vh;display:grid;place-items:center;padding:2.4vh 2.4vw;position:relative;perspective:1600px;}
+.slide{width:min(94vw,177.78vh);aspect-ratio:16/9;border-radius:32px;position:absolute;overflow:hidden;padding:3.6% 5.1% 4.1%;background:linear-gradient(135deg,rgba(255,255,255,.96),rgba(249,252,255,.90));box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.92);isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;gap:clamp(10px,1.4vh,20px);opacity:0;pointer-events:none;transform:translateX(34px) scale(.985) rotateY(-3deg);filter:blur(6px);transition:opacity .42s ease,transform .55s cubic-bezier(.22,.9,.18,1),filter .42s ease;}
+.slide.active{opacity:1;pointer-events:auto;transform:translateX(0) scale(1) rotateY(0);filter:none;z-index:3;}
+.slide.leaving{opacity:0;transform:translateX(-26px) scale(.992) rotateY(2deg);filter:blur(3px);z-index:2;}
+.slide::before{content:"";position:absolute;inset:0;z-index:-4;background:
+  linear-gradient(115deg,rgba(47,97,201,.12),transparent 37%),
+  radial-gradient(circle at 93% 9%,rgba(240,160,58,.20),transparent 23%),
+  radial-gradient(circle at 5% 88%,rgba(42,169,201,.14),transparent 27%);}
+.slide::after{content:"";position:absolute;left:0;right:0;bottom:0;height:25%;z-index:-3;background:
+  linear-gradient(178deg,transparent 0%,rgba(47,97,201,.055) 100%),
+  repeating-linear-gradient(135deg,rgba(19,36,67,.045) 0 1px,transparent 1px 13px);clip-path:polygon(0 42%,18% 30%,42% 56%,63% 34%,81% 50%,100% 24%,100% 100%,0 100%);opacity:.75;}
+.slide .visual-orb{position:absolute;right:5.4%;top:15%;width:17%;aspect-ratio:1;border-radius:42% 58% 47% 53%;background:linear-gradient(135deg,rgba(47,97,201,.14),rgba(42,169,201,.09),rgba(240,160,58,.16));filter:blur(.2px);z-index:-2;}
+.decor-line{position:absolute;left:5.1%;right:5.1%;top:14%;height:1px;background:linear-gradient(90deg,rgba(47,97,201,.50),rgba(42,169,201,.18),transparent);}
+.decor-line::after{content:"";position:absolute;left:0;top:-2px;width:64px;height:5px;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--amber));}
+.topline{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;min-height:34px;color:var(--muted);font-size:calc(13px*var(--scale));letter-spacing:.05em;}
+.kicker{display:inline-flex;gap:.55em;align-items:center;padding:.42em .84em;border-radius:999px;background:rgba(255,255,255,.62);border:1px solid rgba(47,97,201,.16);font-size:calc(13px*var(--scale));font-weight:850;color:#214c9e;box-shadow:0 8px 24px rgba(47,97,201,.07);}
+.kicker::before{content:"";width:.58em;height:.58em;border-radius:50%;background:linear-gradient(135deg,var(--amber),var(--cyan));box-shadow:0 0 0 4px rgba(240,160,58,.13)}
+.page-no{font-family:var(--num-font);font-weight:900;color:rgba(19,36,67,.36);font-size:calc(17px*var(--scale));letter-spacing:.01em;}
+h1,h2,h3,p{margin:0;position:relative;z-index:2}h1,h2{font-family:var(--title-font);font-weight:900;color:var(--navy);letter-spacing:-.048em;text-wrap:balance;}
+h1{font-size:calc(58px*var(--scale));line-height:1.06;max-width:72%;margin:0 0 .2rem;}
+h2{font-size:calc(42px*var(--scale));line-height:1.13;max-width:91%;margin:.1rem 0 .25rem;}
+h3{font-size:calc(21px*var(--scale));line-height:1.28;font-weight:900;color:#20448d;margin:.1rem 0 .3rem;}
+.subtitle{font-size:calc(21px*var(--scale));line-height:1.62;color:#536178;max-width:74%;font-weight:640;margin:.25rem 0 auto;}
+.title-accent{display:block;width:92px;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--amber));margin:.75rem 0 0;box-shadow:0 8px 20px rgba(47,97,201,.18);}
+.hero-note{position:absolute;right:6%;bottom:15%;width:29%;z-index:2;padding:1.1rem 1.2rem;border-radius:24px;background:linear-gradient(135deg,rgba(10,22,48,.92),rgba(23,44,82,.88));color:white;box-shadow:0 18px 48px rgba(13,35,76,.26);border:1px solid rgba(255,255,255,.12)}
+.hero-note b{display:block;font-family:var(--title-font);font-size:calc(25px*var(--scale));margin-bottom:.35rem;color:#fff4d8}.hero-note span{font-size:calc(16px*var(--scale));line-height:1.55;color:rgba(255,255,255,.82)}
+.grid{display:grid;gap:clamp(.72rem,1.4vh,1rem);position:relative;z-index:2;margin:0;align-content:center}.cols2{grid-template-columns:repeat(2,1fr)}.cols3{grid-template-columns:repeat(3,1fr)}.cols4{grid-template-columns:repeat(4,1fr)}
+.card{position:relative;overflow:hidden;background:var(--card);border:1px solid rgba(47,97,201,.13);border-radius:24px;padding:1rem 1.08rem 1rem 1.2rem;box-shadow:0 14px 34px rgba(13,35,76,.08);backdrop-filter:blur(14px);min-height:112px;display:flex;flex-direction:column;justify-content:center;}
+.card::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:5px;border-radius:99px;background:linear-gradient(180deg,var(--blue),var(--cyan));opacity:.78}.card.hot::before{background:linear-gradient(180deg,var(--amber),var(--rose))}.card.green::before{background:linear-gradient(180deg,var(--green),var(--cyan))}
+.card::after{content:"";position:absolute;right:-36px;bottom:-36px;width:90px;height:90px;border-radius:50%;background:rgba(47,97,201,.055);}
+.card b{display:block;font-family:var(--title-font);font-size:calc(22px*var(--scale));line-height:1.25;color:#153a80;margin-bottom:.38rem;letter-spacing:-.03em}.card span,.card li{font-size:calc(17px*var(--scale));line-height:1.52;color:#43516a;font-weight:560}.card ul{margin:.15rem 0 0;padding-left:1.05rem}.card strong{color:#123f99;font-weight:950}
+.speak{position:relative;z-index:2;margin:0;padding:1rem 1.2rem 1rem 1.45rem;border-radius:22px;background:linear-gradient(135deg,rgba(255,250,242,.90),rgba(255,255,255,.72));border:1px solid rgba(240,160,58,.22);box-shadow:0 12px 32px rgba(240,160,58,.08);font-size:calc(21px*var(--scale));line-height:1.62;font-weight:650;color:#25324a;max-width:100%;}
+.speak::before{content:"";position:absolute;left:0;top:20%;bottom:20%;width:6px;border-radius:99px;background:linear-gradient(180deg,var(--amber),var(--rose));}
+.quote{position:relative;z-index:2;font-family:var(--title-font);font-weight:900;font-size:calc(38px*var(--scale));line-height:1.34;letter-spacing:-.045em;color:var(--navy);max-width:90%;margin:0}.quote em{font-style:normal;color:#2458d3;background:linear-gradient(180deg,transparent 58%,rgba(240,160,58,.26) 0)}
+.pillrow{display:flex;gap:.7rem;flex-wrap:wrap;position:relative;z-index:2;margin:0}.pill{font-size:calc(19px*var(--scale));font-weight:900;color:#193870;padding:.54rem .92rem;border-radius:999px;background:linear-gradient(135deg,rgba(47,97,201,.10),rgba(42,169,201,.08),rgba(240,160,58,.10));border:1px solid rgba(47,97,201,.13);box-shadow:0 8px 20px rgba(47,97,201,.055)}
+.flow{position:relative;z-index:2;display:flex;align-items:stretch;gap:.72rem;margin:0}.step{flex:1;display:grid;place-items:center;text-align:center;min-height:78px;border-radius:22px;background:linear-gradient(135deg,#ffffff,#eff6ff);border:1px solid rgba(47,97,201,.14);box-shadow:0 12px 28px rgba(47,97,201,.08);font-family:var(--title-font);font-size:calc(21px*var(--scale));line-height:1.34;font-weight:900;color:#17356e}.arrow{align-self:center;font-size:calc(27px*var(--scale));font-weight:900;color:var(--blue)}
+.num{font-family:var(--num-font);font-size:calc(54px*var(--scale));font-weight:900;line-height:.95;color:#2f61c9;letter-spacing:-.07em}.num+span{font-weight:800;font-size:calc(17px*var(--scale));color:#52627a}.section-mark{position:absolute;right:5.8%;top:19%;z-index:-1;font-family:var(--num-font);font-size:calc(118px*var(--scale));font-weight:900;color:rgba(47,97,201,.065);line-height:1;}
+.footer{position:relative;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:1rem;color:rgba(83,97,120,.82);font-size:calc(12.5px*var(--scale));font-weight:760;margin-top:.1rem}.bar{height:7px;width:28%;background:rgba(47,97,201,.11);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;width:var(--progress);border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--amber));transition:width .55s ease;}
+/* 页面布局微调：让内容在画面中自然铺开 */
+.slide>h2+.grid,.slide>.quote+.grid,.slide>.flow+.grid{margin-top:.15rem}.slide>h2+.speak{margin-top:auto}.slide:nth-child(1){justify-content:center}.slide:nth-child(1) .topline{position:absolute;left:5.1%;right:5.1%;top:4.8%}.slide:nth-child(1) .footer{position:absolute;left:5.1%;right:5.1%;bottom:4%}.slide:nth-child(1) .decor-line{display:none}.slide:nth-child(1)::after{height:38%;opacity:.9}.slide:nth-child(1) h1{margin-top:2rem}.slide:nth-child(1) .hero-note{bottom:19%}.slide:nth-child(6) .grid.cols4 .card{min-height:120px;text-align:center}.slide:nth-child(7) .grid.cols3 .card{min-height:124px}.slide:nth-child(12) .pillrow{justify-content:center}.slide:nth-child(14) .quote{align-self:center;text-align:center;max-width:86%;}
+.controls{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:999px;background:rgba(10,22,48,.54);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(14px);color:white;opacity:.30;transition:.22s}.controls:hover{opacity:1;transform:translateY(-1px)}.controls button{border:0;cursor:pointer;color:white;border-radius:999px;padding:8px 12px;font-weight:900;background:rgba(255,255,255,.16)}.controls button:hover{background:rgba(255,255,255,.25)}.controls .count{min-width:58px;text-align:center;font-size:13px;font-weight:800}.hint{position:fixed;left:18px;bottom:18px;z-index:20;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.44);color:rgba(19,36,67,.50);font-size:13px;font-weight:760;backdrop-filter:blur(8px)}
+.appear{opacity:0;transform:translateY(14px);animation:appear .58s cubic-bezier(.2,.8,.2,1) forwards}.appear:nth-child(2){animation-delay:.06s}.appear:nth-child(3){animation-delay:.12s}.appear:nth-child(4){animation-delay:.18s}.appear:nth-child(5){animation-delay:.24s}.appear:nth-child(6){animation-delay:.30s}@keyframes appear{to{opacity:1;transform:none}}
+@media(max-width:900px){.slide{padding:5.2%}.cols3,.cols4{grid-template-columns:repeat(2,1fr)}h1{font-size:calc(46px*var(--scale));max-width:90%}h2{font-size:calc(34px*var(--scale))}.hero-note{display:none}.subtitle{max-width:92%}.speak{font-size:calc(18px*var(--scale))}.card{min-height:auto}.slide{gap:10px}}
+
+
+/* 封面专项优化：只作用于第一页 */
+.slide.cover-slide{
+  padding:0;
+  justify-content:initial;
+  background:
+    linear-gradient(120deg,rgba(10,22,48,.96) 0%,rgba(19,45,90,.94) 44%,rgba(244,249,255,.96) 44.4%,rgba(255,252,245,.96) 100%);
+  color:white;
+  border:1px solid rgba(255,255,255,.86);
+}
+.slide.cover-slide::before{
+  background:
+    radial-gradient(circle at 18% 18%,rgba(87,150,255,.28),transparent 30%),
+    radial-gradient(circle at 36% 76%,rgba(240,160,58,.24),transparent 28%),
+    linear-gradient(135deg,rgba(255,255,255,.08),transparent 48%);
+}
+.slide.cover-slide::after{
+  height:100%;opacity:.34;clip-path:none;background:
+    repeating-linear-gradient(0deg,rgba(255,255,255,.055) 0 1px,transparent 1px 18px),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 1px,transparent 1px 18px);
+  mask-image:linear-gradient(90deg,#000 0%,#000 44%,transparent 70%);
+}
+.cover-canvas{position:absolute;inset:0;z-index:-1;overflow:hidden;}
+.cover-canvas .ring{position:absolute;border:1px solid rgba(255,255,255,.16);border-radius:50%;}
+.cover-canvas .r1{width:38%;aspect-ratio:1;left:-10%;top:10%;}
+.cover-canvas .r2{width:28%;aspect-ratio:1;left:25%;bottom:-13%;border-color:rgba(240,160,58,.22);}
+.cover-canvas .slash{position:absolute;width:38%;height:130%;left:35%;top:-15%;background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,.02));transform:skewX(-14deg);box-shadow:18px 0 50px rgba(10,22,48,.12);}
+.cover-wrap{position:relative;z-index:3;width:100%;height:100%;display:grid;grid-template-columns:44% 56%;}
+.cover-left{padding:5.2% 4.8% 5.5% 6.2%;display:flex;flex-direction:column;justify-content:space-between;}
+.cover-school{font-size:calc(16px*var(--scale));font-weight:850;letter-spacing:.12em;color:rgba(255,255,255,.84);display:flex;align-items:center;gap:.7rem;}
+.cover-school::before{content:"";width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--amber),var(--cyan));box-shadow:0 0 0 6px rgba(255,255,255,.08)}
+.cover-core{margin-top:auto;margin-bottom:auto;}
+.cover-label{display:inline-flex;align-items:center;gap:.55rem;padding:.48rem .85rem;border-radius:999px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);font-size:calc(14px*var(--scale));font-weight:900;color:#ffe4aa;letter-spacing:.04em;}
+.cover-title{font-family:var(--title-font);font-size:calc(60px*var(--scale));line-height:1.08;font-weight:950;letter-spacing:-.055em;color:#fff;margin:1.05rem 0 .95rem;text-shadow:0 14px 38px rgba(0,0,0,.22);}
+.cover-title small{display:block;font-family:var(--body-font);font-size:calc(23px*var(--scale));letter-spacing:.12em;color:rgba(255,255,255,.70);font-weight:800;margin-top:.65rem;}
+.cover-line{width:112px;height:8px;border-radius:999px;background:linear-gradient(90deg,#ffd083,#5bcce1,#7aa5ff);box-shadow:0 14px 30px rgba(42,169,201,.24);}
+.cover-meta{display:grid;gap:.45rem;font-size:calc(16px*var(--scale));line-height:1.5;color:rgba(255,255,255,.74);font-weight:650;}
+.cover-meta b{color:white;font-weight:900;}
+.cover-right{padding:5.4% 5.8% 5.2% 4.7%;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink);}
+.cover-date{align-self:flex-end;font-family:var(--num-font);font-size:calc(20px*var(--scale));font-weight:900;color:rgba(19,36,67,.42);letter-spacing:.02em;}
+.cover-statement{max-width:86%;margin-top:2.3rem;}
+.cover-statement .overline{font-size:calc(15px*var(--scale));font-weight:950;letter-spacing:.14em;color:#2f61c9;margin-bottom:.75rem;}
+.cover-statement p{font-family:var(--title-font);font-size:calc(36px*var(--scale));line-height:1.34;font-weight:950;letter-spacing:-.045em;color:#132443;}
+.cover-statement em{font-style:normal;color:#2458d3;background:linear-gradient(180deg,transparent 58%,rgba(240,160,58,.28) 0);}
+.cover-keywords{display:grid;grid-template-columns:repeat(2,1fr);gap:.85rem;margin-top:1.7rem;max-width:88%;}
+.cover-key{padding:.88rem 1rem;border-radius:20px;background:rgba(255,255,255,.74);border:1px solid rgba(47,97,201,.13);box-shadow:0 14px 32px rgba(13,35,76,.08);backdrop-filter:blur(12px);}
+.cover-key b{display:block;font-family:var(--title-font);font-size:calc(20px*var(--scale));color:#163b82;margin-bottom:.25rem;}
+.cover-key span{font-size:calc(14.5px*var(--scale));color:#63718a;font-weight:650;line-height:1.4;}
+.cover-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;}
+.cover-bottom .motto{font-size:calc(17px*var(--scale));font-weight:850;color:#31415e;line-height:1.55;max-width:68%;}
+.cover-bottom .motto::before{content:"";display:block;width:56px;height:5px;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--amber));margin-bottom:.65rem;}
+.cover-bottom .page-tag{font-family:var(--num-font);font-size:calc(34px*var(--scale));font-weight:900;color:rgba(47,97,201,.24);}
+.cover-slide .footer,.cover-slide .topline,.cover-slide .decor-line,.cover-slide .visual-orb,.cover-slide .pillrow,.cover-slide .hero-note,.cover-slide .subtitle,.cover-slide .title-accent{display:none!important;}
+@media(max-width:900px){.cover-wrap{grid-template-columns:1fr}.cover-left{min-height:45%;}.cover-right{padding-top:3%;}.cover-title{font-size:calc(44px*var(--scale));}.cover-statement{max-width:100%;}.cover-keywords{max-width:100%;}.cover-bottom .motto{max-width:80%;}}
+
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+<section class="slide active cover-slide">
+  <div class="cover-canvas"><span class="ring r1"></span><span class="ring r2"></span><span class="slash"></span></div>
+  <div class="cover-wrap">
+    <div class="cover-left">
+      <div class="cover-school">瑞安市新纪元实验学校教务处</div>
+      <div class="cover-core">
+        <div class="cover-label">2025 学年第二学期</div>
+        <h1 class="cover-title">教学月查工作<br>阶段总结及反思<small>MONTHLY TEACHING REVIEW</small></h1>
+        <div class="cover-line"></div>
+      </div>
+      <div class="cover-meta">
+        <span>汇报人：<b>李丕旭</b></span>
+        <span>汇报时间：<b>2026 年 6 月 1 日</b></span>
+      </div>
+    </div>
+    <div class="cover-right">
+      <div class="cover-date">2026 / 06 / 01</div>
+      <div>
+        <div class="cover-statement">
+          <div class="overline">汇报主线</div>
+          <p>月查不是为了“管住”教师，<br>而是为了<em>看见问题、支持改进、成就教师</em>。</p>
+        </div>
+        <div class="cover-keywords">
+          <div class="cover-key appear"><b>规范为基</b><span>制度重构，流程更清晰</span></div>
+          <div class="cover-key appear"><b>增值为本</b><span>关注进步，突出发展性</span></div>
+          <div class="cover-key appear"><b>服务为向</b><span>从检查走向诊断支持</span></div>
+          <div class="cover-key appear"><b>质量为王</b><span>让月查推动教学改进</span></div>
+        </div>
+      </div>
+      <div class="cover-bottom">
+        <div class="motto">从“检查结果”走向“改进支持”，让管理更有温度，让评价更有力量。</div>
+        <div class="page-tag">01</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">汇报结构</span><span class="page-no">01</span></div><div class="decor-line"></div><div class="section-mark">4Q</div>
+  <h2>今天的汇报，主要回答四个问题</h2>
+  <div class="grid cols4">
+    <div class="card appear"><b>01 怎么做？</b><span>制度框架、流程分工、免检机制。</span></div>
+    <div class="card appear green"><b>02 做得怎样？</b><span>成效亮点与运行中的真实问题。</span></div>
+    <div class="card appear hot"><b>03 激励如何？</b><span>教师关注结果，但激励作用还不够充分。</span></div>
+    <div class="card appear"><b>04 如何改进？</b><span>管服并重、多元激励、过程赋能。</span></div>
+  </div>
+  <p class="speak">我的基本判断是：月查制度已经搭起了框架，也产生了管理效果；但要真正促进教师发展，还需要把“检查结果”转化为“改进支持”。</p>
+  <div class="footer"><span>一条主线：月查不是为了管住教师，而是为了成就教师。</span><div class="bar"><i></i></div><span>2 / 14</span></div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">一、月考核怎么做</span><span class="page-no">制度重构</span></div><div class="decor-line"></div><div class="section-mark">01</div>
+  <h2>本学期月查工作的核心思路</h2>
+  <p class="quote">可以概括为：<em>一聚焦、两分开、三保障</em></p>
+  <div class="grid cols3">
+    <div class="card appear"><b>一聚焦</b><span>聚焦过程性检查的落实，向过程要质量。</span></div>
+    <div class="card appear green"><b>两分开</b><span>日常评价与终结性评价分开；全员检查与精准帮扶分开。</span></div>
+    <div class="card appear hot"><b>三保障</b><span>保障制度规范的刚性、数据的客观性、反馈的及时性。</span></div>
+  </div>
+  <div class="footer"><span>制度设计的起点：让月查更规范、更精准、更有改进价值。</span><div class="bar"><i></i></div><span>3 / 14</span></div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">制度框架</span><span class="page-no">SOP + 考核评价 + 红线管理</span></div><div class="decor-line"></div>
+  <h2>构建“三位一体”的教学质量保障体系</h2>
+  <div class="flow"><div class="step appear">操作规范<br>SOP</div><div class="arrow">＋</div><div class="step appear">月度考核<br>100分</div><div class="arrow">＋</div><div class="step appear">红线管理<br>一票否决</div></div>
+  <div class="grid cols2">
+    <div class="card appear"><b>基础常规 50分</b><ul><li>备课与教案</li><li>课堂教学</li><li>作业布置与批改</li><li>辅导与教研</li></ul></div>
+    <div class="card appear hot"><b>教学实绩 50分</b><ul><li>均分控制</li><li>合格率巩固</li><li>Z分进步率</li><li>培优增量</li></ul></div>
+  </div>
+  <p class="speak">评价结果按 A、B、C、D 四档定档，并与差异化激励挂钩。制度上既关注教学常规，也关注教学结果和增值表现。</p>
+  <div class="footer"><span>设计特点：基础规范 + 增值评价。</span><div class="bar"><i></i></div><span>4 / 14</span></div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">执行流程</span><span class="page-no">过程性检查成为核心环节</span></div><div class="decor-line"></div>
+  <h2>月查不只看月底材料，更看平时过程</h2>
+  <div class="flow"><div class="step appear">第二周<br>过程检查</div><div class="arrow">→</div><div class="step appear">20号左右<br>正式通知</div><div class="arrow">→</div><div class="step appear">月末<br>数据汇总</div><div class="arrow">→</div><div class="step appear">校长室<br>审核定档</div></div>
+  <div class="grid cols3">
+    <div class="card appear"><b>课堂</b><span>随堂听课、一日四巡，关注课堂真实状态。</span></div>
+    <div class="card appear green"><b>作业</b><span>过程作业检查，关注设计、批改、二批与反馈。</span></div>
+    <div class="card appear hot"><b>教研</b><span>在线登记、过程留痕，推动教研备课组落实。</span></div>
+  </div>
+  <p class="speak">过程性检查中发现的问题，第一时间反馈给教师或教研备课组，努力把“发现问题”前移到“及时改进”。</p>
+  <div class="footer"><span>执行关键词：双轨记录、过程沉淀、及时反馈。</span><div class="bar"><i></i></div><span>5 / 14</span></div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">免检机制</span><span class="page-no">信任赋能</span></div><div class="decor-line"></div><div class="section-mark">免</div>
+  <h2>用“免检”释放优秀教师，也让检查资源更聚焦</h2>
+  <div class="grid cols4">
+    <div class="card appear"><div class="num">15</div><span>语文学科</span></div><div class="card appear green"><div class="num">14</div><span>数学学科</span></div><div class="card appear hot"><div class="num">12</div><span>英语学科</span></div><div class="card appear"><div class="num">17</div><span>科学学科</span></div>
+  </div>
+  <div class="grid cols2">
+    <div class="card appear"><b>对优秀教师</b><span>减少重复性事务，让更多时间投入教学效能提升。</span></div>
+    <div class="card appear green"><b>对薄弱帮扶</b><span>把有限月查资源投向更需要诊断和支持的教师。</span></div>
+  </div>
+  <p class="speak">免检不是放松要求，而是一种基于信任的激励；同时，学校仍保留不定期暗访，确保常规底线不松动。</p>
+  <div class="footer"><span>管理智慧：以激励代替单纯控制。</span><div class="bar"><i></i></div><span>6 / 14</span></div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">二、主要成效</span><span class="page-no">做了之后的优点</span></div><div class="decor-line"></div><div class="section-mark">效</div>
+  <h2>月查制度已经带来五个方面的积极变化</h2>
+  <div class="grid cols3">
+    <div class="card appear"><b>化繁为简</b><span>减轻教务处、教研组、备课组三级检查压力。</span></div>
+    <div class="card appear green"><b>突出过程</b><span>随堂听课和作业检查让“检查即教研”逐步发生。</span></div>
+    <div class="card appear hot"><b>量化系统</b><span>常规维度与实绩指标清晰，便于纵向比较。</span></div>
+    <div class="card appear"><b>维度全面</b><span>覆盖备课、上课、作业、辅导、教研、成绩全过程。</span></div>
+    <div class="card appear green"><b>免检聚焦</b><span>既激励优秀，也让帮扶资源更精准。</span></div>
+    <div class="card appear hot"><b>数据积累</b><span>为后续诊断、改进和趋势分析打下基础。</span></div>
+  </div>
+  <div class="footer"><span>成效判断：制度从“有没有”走向“能不能更有效”。</span><div class="bar"><i></i></div><span>7 / 14</span></div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">存在问题</span><span class="page-no">真实反思</span></div><div class="decor-line"></div><div class="section-mark">?</div>
+  <h2>当前最大的挑战：闭环还没有完全打通</h2>
+  <p class="speak">制度设计的初衷是促进和改善教师的教学样态，但实际执行中，检查是否细致、标准是否统一、反馈是否深入，都会影响月查的真实性和公信力。</p>
+  <div class="grid cols2">
+    <div class="card appear hot"><b>制度与落地有落差</b><span>检查只是手段，改进才是目的；目前“促进改进”的评价机制还不够系统。</span></div>
+    <div class="card appear"><b>数据区分度不足</b><span>部分数据来源较单一，主观评分和平台记录容易雷同，难以充分呈现教学复杂性。</span></div>
+    <div class="card appear green"><b>反馈深度不够</b><span>照片反馈、数据登记做到位，但深入交流和共同促进还需加强。</span></div>
+    <div class="card appear hot"><b>公示反馈不健全</b><span>教师参与感、透明度和结构化诊断报告仍需完善。</span></div>
+  </div>
+  <div class="footer"><span>关键判断：月查不能停留在“查到问题”，还要走向“帮助解决问题”。</span><div class="bar"><i></i></div><span>8 / 14</span></div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">问题聚焦</span><span class="page-no">三条主线</span></div><div class="decor-line"></div>
+  <h2>过程性检查还要继续往深处走</h2>
+  <div class="grid cols3">
+    <div class="card appear hot"><b>课堂常规</b><span>一日四巡力度和反馈有松懈趋势，部分巡查流于形式，问题跟进不够及时。</span></div>
+    <div class="card appear"><b>教研引领</b><span>部分教研组、备课组仍存在“会议式教研”“档案式教研”的形式化倾向。</span></div>
+    <div class="card appear green"><b>作业管理</b><span>作业设计、每日时长、错题整理、二批落实、面批面改等关键环节仍需深入分析。</span></div>
+  </div>
+  <p class="speak">从这三个角度看，月查下一步不能只强化“查”，还要强化“研”和“改”，让检查真正进入课堂、进入作业、进入教研组建设。</p>
+  <div class="footer"><span>过程检查的升级方向：更常态、更深入、更有指导性。</span><div class="bar"><i></i></div><span>9 / 14</span></div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">三、激励作用</span><span class="page-no">关注 ≠ 受激励</span></div><div class="decor-line"></div><div class="section-mark">激</div>
+  <h2>教师普遍关注月查结果，但激励面仍然偏窄</h2>
+  <p class="quote">“关注结果”不等于“真正被激励”。</p>
+  <div class="grid cols3">
+    <div class="card appear"><b>外部激励为主</b><span>等级、奖金、排名比较明显，但专业认同、成就感、归属感激发不足。</span></div>
+    <div class="card appear hot"><b>标签效应存在</b><span>固定比例分档容易制造“赢家”和“输家”，对成长型教师不够友好。</span></div>
+    <div class="card appear green"><b>管强服弱</b><span>教师感受到更多是“被评价”，而不是“被看见、被支持”。</span></div>
+  </div>
+  <p class="speak">特别是 B 档和 C 档教师，可能会产生“我做得并不差，但制度告诉我还不够好”的感受，这会削弱月查的积极塑造作用。</p>
+  <div class="footer"><span>激励改进重点：让不同类型的努力都能被看见。</span><div class="bar"><i></i></div><span>10 / 14</span></div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">四、下一步改进</span><span class="page-no">总体方向</span></div><div class="decor-line"></div><div class="section-mark">转</div>
+  <h2>下一步的总体思路：三个转向</h2>
+  <div class="grid cols3">
+    <div class="card appear"><b>从以管为主</b><span>走向 <strong>管服并重</strong><br>既有规范约束，也有诊断支持。</span></div>
+    <div class="card appear hot"><b>从单一排序</b><span>走向 <strong>多元激励</strong><br>让成绩、进步、创新、课堂魅力都被认可。</span></div>
+    <div class="card appear green"><b>从结果反馈</b><span>走向 <strong>过程赋能</strong><br>用过程数据推动真实改进。</span></div>
+  </div>
+  <p class="speak">也就是说，月查的落脚点不是“定一个档”，而是让每位教师知道：我好在哪里、问题在哪里、下一步怎么改。</p>
+  <div class="footer"><span>总目标：让月查成为教学质量高位可持续发展的引擎。</span><div class="bar"><i></i></div><span>11 / 14</span></div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">改进路径 1</span><span class="page-no">评价与激励</span></div><div class="decor-line"></div>
+  <h2>做强增值评价，构建多元激励体系</h2>
+  <div class="grid cols2">
+    <div class="card appear"><b>坚持化繁为简</b><span>继续突出大型考试和关键节点考试的增值考核，让 Z 分进步率、培优增量成为核心引擎。</span></div>
+    <div class="card appear green"><b>扩大激励覆盖面</b><span>从“少数人获 A”变为“多数人被看见”，让不同类型的优秀都有出口。</span></div>
+  </div>
+  <div class="pillrow"><span class="pill appear">教学月度创新奖</span><span class="pill appear">教学业绩优秀奖</span><span class="pill appear">课堂魅力榜</span><span class="pill appear">最佳进步奖</span></div>
+  <p class="speak">这样做的意义在于：让绝对排名不占优、但持续进步的教师也能获得公正认可，形成更积极的专业发展氛围。</p>
+  <div class="footer"><span>评价改革关键词：增值、进步、创新、魅力。</span><div class="bar"><i></i></div><span>12 / 14</span></div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">改进路径 2</span><span class="page-no">教研与数据治理</span></div><div class="decor-line"></div>
+  <h2>以教研组建设和数据治理支撑月查升级</h2>
+  <div class="grid cols3">
+    <div class="card appear"><b>教研组项目化</b><span>划定基准动作，鼓励学科组围绕教学设计、作业改革、命题能力、AI融合等申报项目。</span></div>
+    <div class="card appear hot"><b>目标达成评价</b><span>以教研组/备课组为单位设定学期增值目标，把目标达成度纳入组长考核。</span></div>
+    <div class="card appear green"><b>处室流程优化</b><span>通知发布、数据采集、统计核算、审核定档、结果反馈形成标准化工作流。</span></div>
+  </div>
+  <p class="speak">同时，要探索 AI 辅助的学情诊断与教务分析工具，依托慧学堡平台推进月查数据的自动化采集和可视化呈现。</p>
+  <div class="footer"><span>从“人工统计”逐步走向“系统赋能”。</span><div class="bar"><i></i></div><span>13 / 14</span></div>
+</section>
+
+<section class="slide">
+  <div class="visual-orb"></div>
+  <div class="topline"><span class="kicker">结语</span><span class="page-no">规范为基｜增值为本｜质量为王</span></div><div class="decor-line"></div><div class="section-mark">终</div>
+  <h2>教学月查的终极目的，不是“管住”教师，而是“成就”教师</h2>
+  <div class="grid cols3">
+    <div class="card appear"><b>诊断报告</b><span>为教师形成个性化月度教学诊断，指出亮点、不足与改进建议。</span></div>
+    <div class="card appear green"><b>反馈面谈</b><span>对 C 档或退步明显教师开展一对一面谈，帮助制定改进计划。</span></div>
+    <div class="card appear hot"><b>巡课升级</b><span>一日四巡从“守底线”升级为“发现亮点、推广经验”。</span></div>
+  </div>
+  <p class="quote">让月查真正成为推动学校教学质量高位可持续发展的<em>有力引擎</em>。</p>
+  <div class="footer"><span>感谢聆听</span><div class="bar"><i></i></div><span>14 / 14</span></div>
+</section>
+
+</div>
+<div class="hint">← / → 翻页　F 全屏</div>
+<div class="controls">
+  <button onclick="prevSlide()">‹</button><span class="count" id="count">1 / 14</span><button onclick="nextSlide()">›</button>
+  <button onclick="changeScale(-0.05)">A-</button><button onclick="changeScale(0.05)">A+</button><button onclick="toggleFull()">⛶</button>
+</div>
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+let index=0; let scale=1;
+slides.forEach((s,n)=>s.style.setProperty('--progress',((n+1)/slides.length*100)+'%'));
+function show(i){
+  const next=(i+slides.length)%slides.length;
+  if(next===index && slides[index].classList.contains('active')){
+    document.getElementById('count').textContent=(index+1)+' / '+slides.length;
+    return;
+  }
+  const prev=index;
+  slides[prev]?.classList.add('leaving');
+  slides[prev]?.classList.remove('active');
+  index=next;
+  slides.forEach((s,n)=>{ if(n!==prev && n!==index) s.classList.remove('active','leaving'); });
+  slides[index].classList.add('active');
+  slides[index].classList.remove('leaving');
+  clearTimeout(slides[prev]?._timer);
+  if(slides[prev]) slides[prev]._timer=setTimeout(()=>slides[prev].classList.remove('leaving'),560);
+  document.getElementById('count').textContent=(index+1)+' / '+slides.length;
+}
+function nextSlide(){show(index+1)} function prevSlide(){show(index-1)}
+function changeScale(delta){scale=Math.max(.78,Math.min(1.28,scale+delta));document.documentElement.style.setProperty('--scale',scale.toFixed(2));}
+function toggleFull(){if(!document.fullscreenElement){document.documentElement.requestFullscreen?.()}else{document.exitFullscreen?.()}}
+document.addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();nextSlide()} if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();prevSlide()} if(e.key==='f'||e.key==='F')toggleFull(); if(e.key==='+'||e.key==='=')changeScale(.05); if(e.key==='-'||e.key==='_')changeScale(-.05);});
+show(0);
+</script>
+</body>
+</html>
